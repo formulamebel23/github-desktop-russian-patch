@@ -12,7 +12,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Получить исходники
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Проверить JavaScript
         shell: pwsh
