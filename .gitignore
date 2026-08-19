@@ -1,0 +1,9 @@
+*.log
+*.tmp
+*.bak
+dry-run-report*.json
+ru-locale-patch.json
+ru-locale-backups/
+node_modules/
+.DS_Store
+Thumbs.db
